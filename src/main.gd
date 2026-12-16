@@ -36,6 +36,7 @@ var mine_vein := -1
 var mine_progress := 0.0
 var battle: Dictionary = {}
 var battle_acc := 0.0
+var battle_count: int = 0
 var log_lines: Array = []
 var veins: Array = []
 var mobs: Array = []
